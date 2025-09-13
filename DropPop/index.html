@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drop Pop - Fun Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <div class="logo">
+                <h1>DROP</h1>
+                <h1>POP</h1>
+            </div>
+            <div class="score-board">
+                <div class="score-item">
+                    <span class="score-label">SCORE</span>
+                    <span class="score-value" id="score">0</span>
+                </div>
+                <div class="score-item">
+                    <span class="score-label">LEVEL</span>
+                    <span class="score-value" id="level">1</span>
+                </div>
+                <div class="score-item">
+                    <span class="score-label">LIVES</span>
+                    <span class="score-value" id="lives">3</span>
+                </div>
+            </div>
+        </header>
+
+        <main class="game-main">
+            <div class="game-area" id="gameArea">
+                <div class="welcome-screen" id="welcomeScreen">
+                    <h2>Welcome to Drop Pop!</h2>
+                    <p>Click the falling objects to pop them and earn points!</p>
+                    <button class="start-btn" id="startBtn">START GAME</button>
+                </div>
+                
+                <div class="game-over-screen" id="gameOverScreen" style="display: none;">
+                    <h2>Game Over!</h2>
+                    <p>Final Score: <span id="finalScore">0</span></p>
+                    <button class="restart-btn" id="restartBtn">PLAY AGAIN</button>
+                </div>
+            </div>
+        </main>
+
+        <footer class="game-footer">
+            <div class="controls">
+                <!-- <p>Use your mouse to click falling objects OR use arrow keys to move the catcher!</p> -->
+                <p>Use your mouse to click falling objects!</p>
+                <p>Don't let them hit the ground!</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
